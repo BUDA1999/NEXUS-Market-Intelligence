@@ -1,4 +1,6 @@
+# NEXUS Changelog
 
+Alterações à personalização NEXUS; o changelog original do TradingAgents permanece separado.
 
 ## 2026-12-17 — fronteira Practice mockada e preparação para demo
 
@@ -7,3 +9,4 @@
 - Feedback externo revisto como não confiável: GitHub API mostra 0 issues e 0 PRs; sem comentários/reviews nos commits recentes examinados. Changelog NEXUS e código relevante examinados; sem alterações ao upstream TradingAgents.
 - Testes locais Linux: 8 testes novos de fronteira, preço mockado, bid/ask, símbolo, estado, stale/futuro e recusa de modo não Practice passaram; 23 testes do painel, 9 de segurança, 10 de UI e 4 de estado passaram (54 no total); `py_compile` passou. Não houve chamadas de rede ao fornecedor nem uso de credenciais.
 - Limitações: protótipo e documentação não tornam broker/IA/feed operacionais. Conta/corretora demo ainda precisam de escolha e confirmação do utilizador; jurisdição não foi inferida. Não testado no Realme C33/Android 13/Termux/ARM64/Python 3.14.8. Próximo passo: Jadilsom confirmar país de residência/jurisdição e broker/conta demo antes de qualquer integração externa.
+
